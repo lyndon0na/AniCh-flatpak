@@ -70,13 +70,13 @@ modules:
       # Retrieved by flatpak on the user's machine, at install and at every
       # update: flatpak-builder never downloads it, it only records the entry in
       # the app metadata. sha256 and size are the published upstream asset
-      # (Sle2p/AniCh 1.5.29, 22632630 bytes). Bumping upstream means editing
+      # (Sle2p/AniCh 1.5.31, 22703122 bytes). Bumping upstream means editing
       # url, sha256 and size here - nothing else in this manifest.
       - type: extra-data
         filename: anich.deb
-        url: https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-linux-1.5.29.deb
-        sha256: d6c74c2e9e307eede122b6a98e6af2cf11f503719505c6bf8b4806e212c699e6
-        size: 22632630
+        url: https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-linux-1.5.31.deb
+        sha256: 56bb7751d24c0be4dafe35b46d5a074dfcfb415b66dc879cfb59d34970e4b55f
+        size: 22703122
         only-arches:
           - x86_64
       - type: file
